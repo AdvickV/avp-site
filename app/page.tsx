@@ -213,7 +213,7 @@ export default function AVPHomepage() {
             </p>
 
             <h2 className="text-3xl font-semibold leading-[1.05] tracking-tight text-white/95 md:text-6xl">
-              Countires I’m glad I
+              Countries I’m glad I
               <span className="text-orange-200"> saw.</span>
             </h2>
           </div>
