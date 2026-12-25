@@ -183,7 +183,7 @@ export default function AVPHomepage() {
           <div className="grid gap-8 md:grid-cols-3">
             <div className="overflow-hidden rounded-[2rem] border border-white/10 bg-white/[0.03] backdrop-blur-2xl">
               <img
-                src="/fragment-1.jpg"
+                src="/fragment-1.jpeg"
                 className="h-[520px] w-full object-cover object-top"
               />
             </div>
